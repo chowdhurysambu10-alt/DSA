@@ -1,0 +1,24 @@
+#include<iostream>
+
+using namespace std;
+
+int main(){
+    int arr[]={4,2,6,8,4,5,6,1,3,5,7};
+
+    for(int i=0;i<11-1;i++){
+        for(int j=0;j<11-i-1;j++){
+            if(arr[j]>arr[j+1]){
+                swap(arr[j],arr[j+1]);
+            }
+        }
+    }
+
+    for(int i=0;i<11;i++){
+        cout<<arr[i]<<" ";
+    }
+
+
+
+return 0;
+
+}
