@@ -13,7 +13,6 @@ for(int i=n-1;i>0;i--){
     if(arr[n-1]>arr[n-2]){
          x=1;
     }
-
 }
 if(x==1){
     cout<<"The array is soted";
