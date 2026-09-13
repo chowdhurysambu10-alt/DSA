@@ -6,17 +6,17 @@ int main(){
 
 
     string str="sambu";
-    // int x= 0;
-    // int y = str.end() - str.begin() - 1; ;
+    int x= 0;
+    int y = str.end() - str.begin() - 1; ;
     
     
 
-    // while(x<y){
-    //     swap(str[x],str[y]);
-    //     x++;
-    //     y--;
-    // }
+    while(x<y){
+        swap(str[x],str[y]);
+        x++;
+        y--;
+    }
 
-    // cout<<str;
+    cout<<str;
     
 }

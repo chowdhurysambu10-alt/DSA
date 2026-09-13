@@ -1,17 +1,14 @@
 #include<iostream>
 #include<stack>
 #include<vector>
-
 using namespace std;
 
 int main(){
 
     int arr[]={2,1,5,6,2,3};
     int n = sizeof(arr)/sizeof(arr[0]);
-
     vector<int>ans(n);
     stack<int>st;
-
     vector<int> left(n);
     vector<int> right(n);
     
@@ -26,11 +23,10 @@ int main(){
         }
         st.push(i);
     }
-
+    
     while(!st.empty()){
         st.pop();
     }
-
 //left    
     for(int i=0 ;i< n;i++){
 
@@ -43,7 +39,6 @@ int main(){
         }
         st.push(i);
     }
-
 
 int ans2 = 0;
 for(int i=0;i<n;i++){
