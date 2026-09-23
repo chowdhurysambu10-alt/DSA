@@ -14,7 +14,6 @@ public:
         }
       }
     }
-
     int numProvinces(vector<vector<int>>& isConnected, int V) {
         vector<int>list[V];
         for(int i=0;i<V;i++){
