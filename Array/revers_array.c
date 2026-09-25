@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main(){
-    int arr[10]={4,2,7,8,1,2,5};
+    int arr[10]={1,2,3,4,5,6};
     int x=0;
     int y=6;
     while (x<y)
@@ -12,7 +12,7 @@ int main(){
         x++;
         y--;
     }
-    for(int i=0;i<6;i++){
+    for(int i=1;i<6 +1;i++){
         printf("%d",arr[i]);
     }
     return 0;
