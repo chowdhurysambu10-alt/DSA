@@ -18,7 +18,7 @@ using namespace std;
 //         q.pop();
 //         for(auto i : adj[node]){
 //             if(vis[i]==0){
-//                 vis[i]=1;
+                // vis[i]=1;
 //                 q.push({i,node});
 //             }
 //             else if(parent !=i){
@@ -46,8 +46,6 @@ using namespace std;
 
 class Solution {
 public:
-
-    
 bool helper (int noed,vector<int> adj[],vector<int>&vis,int parent){
     vis[noed]=1;
     for(auto i : adj[noed]){
@@ -116,8 +114,6 @@ int main() {
     // 2 -- 3
     adj[2].push_back(3);
     adj[3].push_back(2);
-
-
 
 
 

@@ -24,6 +24,16 @@ vector<int> dfsOfGraph(int V, vector<int> adj[]) {
     return ans;
 }
 
+
+vector<int> dfsOfGraph(int V, vector<int> adj[]) {
+    
+    vector<int>vis(V,0);
+    vis[0]=1;
+    vector<int>ans;
+    helper(0,adj,vis,ans);
+    return ans;
+}
+
 int main() {
     int V = 5;
     vector<int> adj[V];

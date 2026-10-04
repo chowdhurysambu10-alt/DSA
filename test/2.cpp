@@ -16,7 +16,7 @@ vector<int>ans(n+m+1);
             ans[j]=brr[x];
             x++;
         }
-        sort(ans.begin(),ans.end());
+        // sort(ans.begin(),ans.end());
 
 for (int i=0;i<ans.size();i++){
     cout<<ans[i];
