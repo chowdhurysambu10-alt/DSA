@@ -27,6 +27,7 @@
 
 // }
 
+
 // Optimize way to approch the finde the mrjor Element. 
 
 
@@ -52,13 +53,9 @@ for(int i=0;i<=n;i++){
     }
 }
 
-
-
-
 // for(int i=0;i<n;i++){
 //     cout<<arr[i];
 // }
-
 
 int f=1, ans=arr[0];
 
@@ -79,6 +76,17 @@ if(f>n/2){
 }
 
 
+// using haspam 
+
+
+vector<int>map(v,0);
+
+for (int i=0;i<arr.size();i++){
+    map[arr[i]]++;
+}
+for (int i=0;i<map.size();i++){
+    x =max(x,map[i]);
+}
 
 
 
