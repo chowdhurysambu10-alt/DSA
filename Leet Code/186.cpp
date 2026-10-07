@@ -3,26 +3,31 @@
 using namespace std;
 
 int main(){
-vector<int>arr={-1,-100,3,99};
+vector<int>nums={-1,-100,3,99};
 // vector<int>arr={1,2,3,4,5,6,7};
 
 
-int k=3;
-int n=arr.size();
-int count =0;
-int x=n-1;
+int n = nums.size();
+        int k=3;
+         k = k % n;
+        int count = 0;       // 0 theke start
+        int x = n - 1;
 
-vector<int>ans(n);
+        vector<int> ans(n);
 
-for(int i=n-1;i>=0;i--){
-    if(count>=k){
-        ans[x]=arr[i];
-        x--;
-    }else{
-        ans[count]=arr[i];
-        count++;
-    }
-}
+        for (int i = n - 1; i >= 0; i--) {
+            if (count >= k) {            // tomar same condition
+                ans[x] = nums[i];
+                x--;
+            } else {
+                ans[k - 1 - count] = nums[i];   // front part ulta dik theke bose
+                count++;
+            }
+        }
+
+        for (int i = 0; i < n; i++) {
+            nums[i] = ans[i];
+        }
 
 for(int i=0;i<n;i++){
     cout<<ans[i]<<" ";
