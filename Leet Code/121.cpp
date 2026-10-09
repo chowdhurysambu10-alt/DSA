@@ -16,12 +16,10 @@ int main(){
     //         }
     //     }
     // }
-
-
-for(int i=0;i<n;i++){
-    x_min=min(x_min,arr[i]);
-    y_max=max(arr[i]-x_min,y_max);
-}
+    for(int i=0;i<n;i++){
+        x_min=min(x_min,arr[i]);
+        y_max=max(arr[i]-x_min,y_max);
+    }
     cout<<y_max;
 
 }

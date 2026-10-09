@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 int main(){
+
 int x=2;
 double n=2;
 
@@ -21,7 +22,6 @@ while(n!=0){
         n=n-1;
         ans=ans*x; 
     }
-    
 }
 
 cout<<ans;

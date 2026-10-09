@@ -8,7 +8,7 @@ int main(){
     int st= 0;
     int end = x-1;
     int tar= 15;
-
+    
    while(st<end){
 
     int sum = arr[st]+arr[end];
@@ -19,7 +19,6 @@ int main(){
 
         return 0;
     }
-
     else if(sum<tar){
         st++;
 

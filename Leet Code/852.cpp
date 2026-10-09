@@ -25,7 +25,8 @@ int main(){
 
 
 int st= 1; 
-        int end = arr.size()-2;
+
+    int end = arr.size()-2;
         while(st<=end){
             
             int mid = st+(end-st)/2;
@@ -37,7 +38,7 @@ int st= 1;
             }else{
                 end = mid-1;
             }
-        }
-        return -1;
-
     }
+    return -1;
+
+}
