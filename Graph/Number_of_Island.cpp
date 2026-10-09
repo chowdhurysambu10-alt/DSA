@@ -16,7 +16,9 @@ void dfs(int i, int j,vector<vector<char>>& grid,vector<vector<int>>& vis,int n,
             dfs(i,j-1,grid,vis,n,m);
             dfs(i,j+1,grid,vis,n,m);
     }
+    
 public:
+
     int numIslands(vector<vector<char>>& grid) {
     int n = grid.size();
     int m = grid[0].size();
@@ -44,7 +46,6 @@ int main() {
         {'1', '1', '0', '0', '0'},
         {'0', '0', '0', '0', '0'}
     };
-
     Solution solution;
     int result = solution.numIslands(grid);
 
