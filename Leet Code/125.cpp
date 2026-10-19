@@ -23,11 +23,13 @@ public:
         if(!alpha(s[i])){
             i++;
             continue;
-        }if(!alpha(s[j])){
+        }
+        
+        if(!alpha(s[j])){
             j--;
             continue;
         }
-
+        
         if(tolower(s[i])!=tolower(s[j])){
             return false;
         }
@@ -35,7 +37,6 @@ public:
         j--;
       }
       return true;
-  
     }
 };
 
@@ -59,12 +60,3 @@ int main() {
 
     return 0;
 }
-
-
-
-
-
-
-
-
-
