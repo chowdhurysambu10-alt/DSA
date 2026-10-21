@@ -31,9 +31,9 @@ int main() {
     cout << "Example 1 Output: " << (result1 ? "true" : "false") << " (Expected: true)" << endl;
 
     
-    // vector<int> nums2 = {3, 2, 1, 0, 4};
-    // bool result2 = solution.canJump(nums2);
-    // cout << "Example 2 Output: " << (result2 ? "true" : "false") << " (Expected: false)" << endl;
+    vector<int> nums2 = {3, 2, 1, 0, 4};
+    bool result2 = solution.canJump(nums2);
+    cout << "Example 2 Output: " << (result2 ? "true" : "false") << " (Expected: false)" << endl;
 
     return 0;
 }
