@@ -10,35 +10,38 @@ public:
     vector<vector<int>> threeSum(vector<int>& nums) {
         
         vector<vector<int>>ans;
+        int n = nums.size();
 
-        set<vector<int>>s;
+        sort(nums.begin(),nums.end());
 
-        int n = nums.size(); 
+        for(int i = 0; i<n;i++){
 
-        for(int i = 0; i<n; i++){
+            if(i> 0 && nums[i]==nums[i-1]){
+                continue; 
+            }
 
-            for(int j = i+1;j<n; j++){
+            int j = i+1;
+            int k = n-1;
 
-                for (int k = j+1;k<n;k++){
-
-                    if(nums[i]+nums[j]+nums[k]==0){
-
-                        vector<int>temp={nums[i], nums[j] ,nums[k]};
-
-                        sort(temp.begin(),temp.end());
-
-                        if(s.find(temp) == s.end()){
-
-                            s.insert(temp);
-
-                            ans.push_back(temp);
-                        }
+            while(j<k){
+                int sum = nums[i]+nums[j]+nums[k];
+                if(sum < 0){
+                    j++;
+                }if(sum>0){
+                    k--;
+                }if(sum == 0){
+                    ans.push_back({nums[i],nums[j],nums[k]});
+                    j++;
+                    k--;
+                    while(j<k && nums[j] == nums[j-1]){
+                        j++;
                     }
                 }
             }
-        }
-        return ans;
 
+        }
+
+    return ans;
     }
 };
 
