@@ -6,52 +6,34 @@ using namespace std;
 class Solution {
 public:
 
-    void dev(vector<int> &nums, int st, int end) {
-
-        int mide = (st + end) / 2;
-        if(st<end){
-        dev(nums, st, mide);
-        dev(nums, mide + 1, end);
-
-        marge(nums, st, mide, end);
-        }
-    }
-
-    void marge(vector<int>& nums, int st, int mide, int end) {
-        int i = st;
-        int j = mide + 1;
-        vector<int> temp;
-
-        while (i <= mide && j <= end) {
-
-            if (nums[i] <= nums[j]) {
-                temp.push_back(nums[i]);
-                i++;
-            } else {
-                temp.push_back(nums[j]);
-                j++;
-            }
-        }
-        while (i <= mide) {
-            temp.push_back(nums[i]);
-            i++;
-        }
-        while (j <= end) {
-            temp.push_back(nums[j]);
-            j++;
-        }
-
-        for (int i = 0; i < temp.size(); i++) {
-            nums[st+i]=temp[i];
-        }
-    }
     void sortColors(vector<int>& nums) {
 
         int n = nums.size();
 
-        dev(nums,0,n-1);
-      
-        
+        int x = 0 , y= 0, z = 0;
+
+        for(int i = 0 ;i<n;i++){
+            if(nums[i]==0){
+                x++;
+            }
+            if(nums[i]==1){
+                y++;
+            }if(nums[i]==2){
+                z++;
+            }
+        }
+
+        for (int i = 0;i<x;i++){
+            nums[i]=0;
+        }
+
+        for (int i = x;i<x+y;i++){
+            nums[i]=1;
+        }
+
+        for (int i =x+y ;i<x+y+z;i++){
+            nums[i]=2;
+        }
     }
 };
 
