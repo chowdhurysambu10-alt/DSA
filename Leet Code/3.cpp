@@ -9,34 +9,13 @@ class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
 
-       vector<char>temp;
-       int max_len = 0;
+        int n = s.size();
 
-       int n = s.size();
-
-       for(int i = 0; i<n;i++){
-        int j = 0;
-        bool found = false;
-
-        while(j<temp.size()){
-            if(temp[j]==s[i]){
-                found = true;
-                break;
+        for(int i = 0 ; i <n i++){
+            for(int j = i; j<n ;j++){
+                if()
             }
-            j++;
         }
-
-        if(found == true){
-            temp.clear();
-        }
-
-        temp.push_back(s[i]);
-        int x = temp.size();
-
-        max_len = max(max_len,x);
-
-       }
-       return max_len;
 
     }
 };
