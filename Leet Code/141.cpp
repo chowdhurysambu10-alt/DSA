@@ -24,6 +24,7 @@ public:
 
             if(i==j){
                 return true;
+                cout<<i->val;
             }
         }
         return false;
