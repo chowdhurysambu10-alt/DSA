@@ -15,8 +15,6 @@ class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
 
-
-
         ListNode * i = head;
 
         unordered_set<ListNode*>set;
@@ -26,7 +24,7 @@ public:
             if(set.find(i)!=set.end()){
                 return i ;
             }
-            
+
             set.insert(i);
             i = i->next;
         }
