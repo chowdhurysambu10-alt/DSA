@@ -16,7 +16,6 @@ class Solution {
 public:
     ListNode* middleNode(ListNode* head) {
 
-
        ListNode* i = head;
        
        int count= 0 ;
@@ -36,8 +35,6 @@ public:
        }
 
        return temp;
-
-  
 
     }
 };
