@@ -7,6 +7,7 @@ class Solution {
 public:
     
     unordered_set<int>set;
+    unorder_set
 
 bool happy(int n){
 
