@@ -49,7 +49,6 @@ public:
             i++;
             j++;
         }
-
         while(j<x){
 
             if(s1[i]==s2[0] && s1[j]==s2[1]){
