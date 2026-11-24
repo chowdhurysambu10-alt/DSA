@@ -14,56 +14,23 @@ public:
 
         // Write your logic here
 // Brought forse-> 
-        // int i = 0;
-        // int n = nums.size();
-        // int j = k-1;
-
-        // vector<int>ans;
-
-        // while(j<n){
-        //    int max1=nums[i];
-        //     for(int a= i ; a<=j; a++){
-        //         max1= max(max1,nums[a]);
-        //     }
-        //     ans.push_back(max1);
-        //     i++;
-        //     j++;
-        // }
-        // return ans;
-
-        // sort(nums.begin(),nums.end());
-
-        // int i = 0;
-        // int n = nums.size();
-        // int j = k-1;
-
-        // vector<int>ans;
-
-        // while(j<n){
-        //     ans.push_back(nums[j]);
-        //     i++;
-        //     j++;
-        // }
-
-        // return ans;
-
-        sort(nums.begin(), nums.end());
 
         int i = 0;
         int n = nums.size();
-        int j = n-k;
+        int j = k-1;
 
-        vector<int> ans;
+        vector<int>ans;
 
-        while (j < n) {
-            ans.push_back(nums[j]);
+        while(j<n){
+           int max1=nums[i];
+            for(int a= i ; a<=j; a++){
+                max1= max(max1,nums[a]);
+            }
+            ans.push_back(max1);
             i++;
             j++;
         }
-
         return ans;
-
-
     }
 };
 
