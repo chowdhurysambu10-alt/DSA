@@ -1,19 +1,23 @@
 #include <iostream>
 #include <vector>
+#include<set>
 
 using namespace std;
 
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-       int k=1;
-       for(int i=1;i<nums.size();i++){
-        if(nums[i]!=nums[k-1]){
-            nums[k]=nums[i];
-            k++;
-        }
-       }
-       return k;
+      set<int>st;
+
+      st.insert(nums.begin(),nums.end());
+
+        int i = 0;
+
+    //    for(auto x : st){
+    //     nums[i] = x;
+    //     i++;
+    //    }
+       return st.size();
     }
 };
 
