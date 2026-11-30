@@ -13,10 +13,10 @@ public:
 
         int i = 0;
 
-    //    for(auto x : st){
-    //     nums[i] = x;
-    //     i++;
-    //    }
+       for(auto x : st){
+        nums[i] = x;
+        i++;
+       }
        return st.size();
     }
 };
