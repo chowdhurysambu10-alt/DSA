@@ -25,8 +25,6 @@ public:
             b[i] = nums[i] + b[i+1];
         }
 
-        int p = 0 ;
-        int q = 0 ;
 
         for(int i = 0 ; i< n ; i ++){
             if(a[i]==b[i]){
