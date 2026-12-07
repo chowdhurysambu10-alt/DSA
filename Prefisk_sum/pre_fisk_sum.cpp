@@ -41,7 +41,7 @@
 using namespace std;
 
 int main() {
-    vector<int> arr = {1,2,3,4,5};
+    vector<int> arr = {1,0,1,0,1};
     int n = arr.size();
 
     vector<int> prefix(n);
