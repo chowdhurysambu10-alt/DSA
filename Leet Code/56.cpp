@@ -11,15 +11,36 @@ public:
     vector<vector<int>> merge(vector<vector<int>>& nums) {
         // Write your logic here
 
+        vector<vector<int>>ans;
+
         int n = nums.size();
 
-    for(int i = 0 ; i < n ; i++ ){
-        for(int j = 0 ; j< 2; j ++){
-            cout<<nums[i][j]<<" ";
-        }
-        cout<<"\n";
-    }
+        sort(nums.begin(), nums.end());
 
+        if(n == 0 ){
+            return ans;
+        }
+
+        int st1 = nums[0][0];
+        int e1 = nums[0][1];
+
+        for(int i = 1 ; i < n ; i ++){
+            int st2=nums[i][0];
+            int e2=nums[i][1];
+
+            if(e1 >= st2){
+                st1 = st1;
+                e1 = max(e1,e2);
+            }else{
+                ans.push_back({st1,e1});
+                st1=st2;
+                e1=e2;
+            }
+        }
+        ans.push_back({st1, e1});
+
+
+        return ans;
         
     }
 };
